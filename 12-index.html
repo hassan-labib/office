@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>مكتبنا</title>
+<meta name="description" content="مكتب شغلنا: كل قسم له مسؤول ومكتب، وابعت تاسك لحد بعينه." />
+<meta name="theme-color" content="#f4efec" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon-192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="apple-touch-icon-180.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="مكتبنا" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="topbar-in">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">مكتبنا</span>
+      </div>
+      <button class="install" id="install" type="button" hidden>ثبّت التطبيق</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img id="hero" src="office.jpg" alt="رسم توضيحي لمكتب مفتوح من فوق، فيه مكاتب وكراسي ولابات ونباتات صغيرة" />
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <h1>كل قسم على مكتبه</h1>
+        <p>ابعت تاسك لمكتب، هتلاقي المسؤول قام من مكتبه واشتغل عليه.</p>
+      </div>
+    </section>
+
+    <section class="summary" id="summary" aria-live="polite"></section>
+
+    <section class="floor" id="floor" aria-label="المكاتب"></section>
+
+    <section class="honest">
+      <h2>إيه الحقيقي وإيه الديكور</h2>
+      <ul>
+        <li><b>حقيقي:</b> أسماء المكاتب والمسؤول عن كل واحد، وآخر شغل كل مكتب والوقت اللي اتكتب فيه.</li>
+        <li><b>حقيقي:</b> التاسك اللي تكتبه بيتجهّز في واتساب بضغطة، وانت اللي تبعته لبطة.</li>
+        <li><b>ديكور:</b> حركة المسؤول ومشهد المكتب والأرقام فوق.</li>
+        <li><b>مش حقيقي:</b> الحالة مش لايف؛ دي صورة وقت آخر تحديث مكتوب فوق.</li>
+      </ul>
+    </section>
+
+    <footer class="foot" id="foot"></footer>
+  </main>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-name" hidden>
+  <div class="sheet-in">
+    <button class="close" id="close" type="button" aria-label="إغلاق">✕</button>
+    <div class="sheet-head">
+      <span class="worker" id="sheet-initial" aria-hidden="true"></span>
+      <div>
+        <p class="sheet-name" id="sheet-name"></p>
+        <p class="sheet-role" id="sheet-role"></p>
+      </div>
+    </div>
+    <p class="sheet-scene" id="sheet-scene" aria-hidden="true">
+      <span class="floorline"></span>
+      <span class="chair"></span>
+      <span class="laptop"></span>
+      <span class="typing"><i></i><i></i><i></i></span>
+      <span class="walker" id="sheet-walker"></span>
+    </p>
+    <p class="sheet-last" id="sheet-last"></p>
+    <div class="mytask" id="mytask" hidden>
+      <p class="mytask-text" id="mytask-text"></p>
+      <p class="mytask-time" id="mytask-time"></p>
+      <button class="ghost small" id="done" type="button">علّمه خلص</button>
+    </div>
+    <label class="field">
+      <span>التاسك</span>
+      <textarea id="task" rows="3" placeholder="اكتب التاسك اللي عايزه..."></textarea>
+    </label>
+    <button class="primary" id="wa" type="button">ابعتها في واتساب</button>
+    <button class="ghost" id="copy" type="button">انسخ التاسك</button>
+    <p class="hint">بيفتح واتساب والنص جاهز، وتختار شات بطة وتبعته. الصفحة مش بتنفّذ الشغل بنفسها.</p>
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
